@@ -1,0 +1,11 @@
+{
+  "name": "portfolio-website",
+  "version": "1.0.0",
+  "description": "Digital portfolio website fusing Apple Intelligence aesthetics with a wireframe cutting-mat grid.",
+  "scripts": {
+    "dev": "npx -y browser-sync start --server --files '*.html, *.css, *.js' --port 3000"
+  },
+  "keywords": [],
+  "author": "Aakash Dyavanapally",
+  "license": "ISC"
+}
